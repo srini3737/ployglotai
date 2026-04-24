@@ -1,0 +1,30 @@
+{% extends "layout.html" %}
+
+{% block content %}
+<div class="dashboard-wrapper">
+    {% include 'sidebar.html' %}
+    <div class="main-content">
+        <div class="feature-card">
+            <h3>🗺️ Multilingual Translator</h3>
+            <p>Translate text to a variety of languages in an instant.</p>
+            <div class="feature-container">
+                <textarea id="translatorInput" rows="6" placeholder="Enter text to translate..."></textarea>
+                <div class="translator-controls">
+                    <label for="targetLang">Translate to:</label>
+                    <select id="targetLang">
+                        <option value="Spanish">Spanish</option>
+                        <option value="French">French</option>
+                        <option value="German">German</option>
+                        <option value="Japanese">Japanese</option>
+                        <option value="Chinese">Chinese</option>
+                    </select>
+                    <button id="translateButton" class="feature-button">Translate</button>
+                </div>
+                <div id="translationResult" class="feature-result">
+                    <!-- Translation will appear here -->
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

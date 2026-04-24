@@ -1,0 +1,36 @@
+<!-- templates/dashboard.html -->
+{% extends "layout.html" %}
+
+{% block content %}
+<div class="dashboard-wrapper">
+    <!-- Include the shared sidebar -->
+    {% include 'sidebar.html' %}
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <div class="welcome-banner">
+            <h2>Welcome back, {{ username }}!</h2>
+            <p>Ready to master a new language today?</p>
+        </div>
+        
+        <div class="feature-card">
+            <h3>Real-Time Chat Tutor</h3>
+            <p>Practice your conversation skills by talking to our AI tutor.</p>
+            <div class="chat-container">
+                <div id="chat-box" class="chat-box">
+                    <div class="message ai-message">
+                        <p>Hello, {{ username }}! What would you like to practice today?</p>
+                    </div>
+                </div>
+                <div id="loading-indicator" class="hidden">
+                    <div class="dot-flashing"></div>
+                </div>
+                <div class="chat-input-area">
+                    <input type="text" id="userInput" placeholder="Type your message here..." autocomplete="off">
+                    <button id="sendButton">Send</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

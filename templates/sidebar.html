@@ -1,0 +1,19 @@
+<!-- templates/sidebar.html -->
+<nav class="sidebar">
+    <div class="sidebar-header">
+        <h3>PolyglotAI Menu</h3>
+    </div>
+    <ul class="sidebar-menu">
+        <!-- We use request.path to determine the active page -->
+        <li class="{{ 'active' if '/dashboard' in request.path }}"><a href="{{ url_for('dashboard') }}">💬 Chat Tutor</a></li>
+        <li class="{{ 'active' if '/grammar' in request.path }}"><a href="{{ url_for('grammar_page') }}">✍️ Grammar Check</a></li>
+        <li class="{{ 'active' if '/pronunciation' in request.path }}"><a href="{{ url_for('pronunciation_page') }}">🗣️ Pronunciation</a></li>
+        <li class="{{ 'active' if '/translator' in request.path }}"><a href="{{ url_for('translator_page') }}">🗺️ Translator</a></li>
+        <li class="{{ 'active' if '/idioms' in request.path }}"><a href="{{ url_for('idioms_page') }}">💡 Idioms & Culture</a></li>
+        <li class="{{ 'active' if '/progress' in request.path }}"><a href="{{ url_for('progress_page') }}">📈 My Progress</a></li>
+    </ul>
+    <div class="sidebar-footer">
+         <p class="welcome-user">User: <strong>{{ username }}</strong></p>
+         <a href="{{ url_for('logout') }}" class="logout-button">Logout</a>
+    </div>
+</nav>

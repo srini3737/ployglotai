@@ -1,0 +1,20 @@
+{% extends "layout.html" %}
+
+{% block content %}
+<div class="dashboard-wrapper">
+    {% include 'sidebar.html' %}
+    <div class="main-content">
+        <div class="feature-card">
+            <h3>💡 Idioms and Cultural Tones</h3>
+            <p>Don't get lost in translation. Understand the true meaning behind common idioms and phrases.</p>
+            <div class="feature-container">
+                <input type="text" id="idiomInput" placeholder="e.g., 'Break a leg' or 'Spill the beans'">
+                <button id="idiomButton" class="feature-button">Explain Phrase</button>
+                <div id="idiomResult" class="feature-result">
+                    <!-- Explanation will appear here -->
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,20 @@
+{% extends "layout.html" %}
+
+{% block content %}
+<div class="dashboard-wrapper">
+    {% include 'sidebar.html' %} <!-- We will create this shared sidebar template -->
+    <div class="main-content">
+        <div class="feature-card">
+            <h3>✍️ Grammar Checker</h3>
+            <p>Enter a sentence or paragraph, and our AI will correct it and explain the errors.</p>
+            <div class="feature-container">
+                <textarea id="grammarInput" rows="6" placeholder="Type or paste your text here..."></textarea>
+                <button id="grammarButton" class="feature-button">Check Grammar</button>
+                <div id="grammarResult" class="feature-result">
+                    <!-- Correction will appear here -->
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,18 @@
+{% extends "layout.html" %}
+
+{% block content %}
+<div class="chat-container">
+    <div id="chat-box" class="chat-box">
+        <div class="message ai-message">
+            <p>Hello! I'm PolyglotAI. What language would you like to learn today?</p>
+        </div>
+    </div>
+    <div id="loading-indicator" class="hidden">
+        <div class="dot-flashing"></div>
+    </div>
+    <div class="chat-input-area">
+        <input type="text" id="userInput" placeholder="Type your message here..." autocomplete="off">
+        <button id="sendButton">Send</button>
+    </div>
+</div>
+{% endblock %}
